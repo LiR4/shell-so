@@ -11,9 +11,6 @@ Um interpretador de comandos (*Shell*) estilo Unix desenvolvido em **Zig** como 
 - [Pré-requisitos](#-pré-requisitos)
 - [Como Compilar e Executar](#-como-compilar-e-executar)
 - [Exemplos de Uso](#-exemplos-de-uso)
-- [Conceitos de SO Aplicados](#-conceitos-de-so-aplicados)
-- [Autores](#-autores)
-
 ---
 
 ## ✨ Funcionalidades
