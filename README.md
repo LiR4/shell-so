@@ -15,8 +15,6 @@ Um interpretador de comandos (*Shell*) estilo Unix desenvolvido em **Zig** como 
 
 ## ✨ Funcionalidades
 
-> **Nota:** Ajuste os itens abaixo conforme os recursos específicos implementados no seu `src/main.zig`.
-
 - **Loop Interativo (REPL):** Leitura, análise léxica/sintática (*parsing*) e execução contínua de linhas de comando com exibição de *prompt* personalizado.
 - **Execução de Programas Externos:** Busca e execução de binários do sistema (como `ls`, `grep`, `cat`, `ps`, etc.) utilizando a variável de ambiente `PATH` ou caminhos relativos/absolutos.
 - **Comandos Internos (*Built-ins*):**
